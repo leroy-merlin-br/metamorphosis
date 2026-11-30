@@ -4,6 +4,7 @@ namespace Tests\TopicHandler\ConfigOptions;
 
 use Metamorphosis\Exceptions\ConfigurationException;
 use Metamorphosis\TopicHandler\ConfigOptions\AvroSchema;
+use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\LaravelTestCase;
 
 class AvroSchemaTest extends LaravelTestCase
@@ -63,9 +64,7 @@ class AvroSchemaTest extends LaravelTestCase
         $this->assertSame($this->data['configOptions'], $result);
     }
 
-    /**
-     * @dataProvider getStrategyScenarios
-     */
+    #[DataProvider('getStrategyScenarios')]
     public function testShouldGetValueSubjectName(array $value, string $expected): void
     {
         // Set
@@ -88,9 +87,7 @@ class AvroSchemaTest extends LaravelTestCase
         $this->assertSame($expected, $result);
     }
 
-    /**
-     * @dataProvider getStrategyErrorScenarios
-     */
+    #[DataProvider('getStrategyErrorScenarios')]
     public function testShouldNotGetValueSubjectName(array $value, string $message): void
     {
         // Set

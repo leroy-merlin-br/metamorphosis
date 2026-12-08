@@ -25,7 +25,7 @@
 
 Metamorphosis provides a simple, straight-forward implementation for working with Kafka inside Laravel applications.
 
-Prefer to read in other language?
+Prefer to read in another language?
 - [Português](readme.pt.md)
 
 <a name="requirements"></a>

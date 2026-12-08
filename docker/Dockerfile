@@ -22,14 +22,14 @@ RUN pecl install xdebug-3.4.2 \
   && rm -rf /tmp/*
 
 RUN cd /tmp \
-  && git clone https://github.com/edenhill/librdkafka.git \
+  && git clone https://github.com/confluentinc/librdkafka -b v2.16.0 \
   && cd librdkafka \
   && ./configure \
   && make \
   && make install \
   && rm -rf /tmp/*
 
-RUN pecl install rdkafka-6.0.3 \
+RUN pecl install rdkafka-6.0.5 \
   && docker-php-ext-enable \
     rdkafka \
     xdebug \

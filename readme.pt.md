@@ -31,7 +31,7 @@ Prefere ler em outro idioma?
 ## Requisitos
 
 - PHP >= 7.1
-- [Driver Kafka](https://github.com/edenhill/librdkafka)
+- [Driver Kafka](https://github.com/confluentinc/librdkafka)
 - [Extensão do Kafka PHP](https://github.com/arnaud-lb/php-rdkafka)
 
 <a name="installation"></a>

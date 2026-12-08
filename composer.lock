@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a9c33018920fd235fa5028d1177a4d3e",
+    "content-hash": "27bfc4ffe94320fe5d3384370976381b",
     "packages": [
         {
             "name": "brick/math",
@@ -7847,20 +7847,20 @@
         },
         {
             "name": "kwn/php-rdkafka-stubs",
-            "version": "v2.2.1",
+            "version": "v3.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kwn/php-rdkafka-stubs.git",
-                "reference": "23b865d6b3e8fe1f080aa7371dc1da3339361996"
+                "reference": "bdd5cdc35c53e6f624e33c5ddc6bdf3cc51041ef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kwn/php-rdkafka-stubs/zipball/23b865d6b3e8fe1f080aa7371dc1da3339361996",
-                "reference": "23b865d6b3e8fe1f080aa7371dc1da3339361996",
+                "url": "https://api.github.com/repos/kwn/php-rdkafka-stubs/zipball/bdd5cdc35c53e6f624e33c5ddc6bdf3cc51041ef",
+                "reference": "bdd5cdc35c53e6f624e33c5ddc6bdf3cc51041ef",
                 "shasum": ""
             },
             "require": {
-                "ext-rdkafka": ">=4.0"
+                "ext-rdkafka": ">=6.0"
             },
             "require-dev": {
                 "phpunit/phpunit": "^8.2.4"
@@ -7879,9 +7879,9 @@
             "description": "Rdkafka extension stubs for your IDE",
             "support": {
                 "issues": "https://github.com/kwn/php-rdkafka-stubs/issues",
-                "source": "https://github.com/kwn/php-rdkafka-stubs/tree/v2.2.1"
+                "source": "https://github.com/kwn/php-rdkafka-stubs/tree/v3.0.1"
             },
-            "time": "2022-08-16T15:27:51+00:00"
+            "time": "2026-04-01T18:48:06+00:00"
         },
         {
             "name": "laravel/pail",
@@ -12542,7 +12542,7 @@
     "prefer-lowest": false,
     "platform": {
         "php": "^8.2",
-        "ext-rdkafka": ">=4.0",
+        "ext-rdkafka": ">=6.0",
         "ext-json": "*"
     },
     "platform-dev": {},

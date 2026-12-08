@@ -32,7 +32,7 @@ Prefer to read in other language?
 ## Requirements
 
 - PHP >= 7.1
-- [Kafka Driver](https://github.com/edenhill/librdkafka)
+- [Kafka Driver](https://github.com/confluentinc/librdkafka)
 - [Kafka PHP Extension](https://github.com/arnaud-lb/php-rdkafka)
 
 <a name="installation"></a>

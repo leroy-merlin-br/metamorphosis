@@ -8,7 +8,7 @@
     "description": "Kafka package for laravel applications",
     "require": {
         "php": "^8.2",
-        "ext-rdkafka": ">=4.0",
+        "ext-rdkafka": ">=6.0",
         "ext-json": "*",
         "guzzlehttp/guzzle": "^7.16.1",
         "illuminate/support": "^12.60",
@@ -20,7 +20,7 @@
         "leroy-merlin-br/coding-standard": "^v3.1.0",
         "phpunit/phpunit": "^11.5",
         "mockery/mockery": "^1.6.6",
-        "kwn/php-rdkafka-stubs": "^2.2.1",
+        "kwn/php-rdkafka-stubs": "^3.0.1",
         "orchestra/testbench": "^10.11",
         "phpro/grumphp": "v2.26.0",
         "vimeo/psalm": "^6.16",
